@@ -1,0 +1,62 @@
+:root {
+  --cream: #F4EEE2;
+  --paper: #FBF8F1;
+  --line: #E6D9BF;
+  --navy: #1E2E58;
+  --ink: #3E4862;
+  --amber: #E2A13A;
+  --rust: #8F5318;
+  --red: #B23A2E;
+  --navy-soft: #C9D3EA;
+}
+
+body { font-family: 'Poppins', Arial, sans-serif; color: var(--ink); }
+
+section {
+  background: var(--cream);
+  padding: 128px 128px 160px;
+  display: flex;
+  flex-direction: column;
+  counter-increment: page;
+}
+
+/* shared header */
+.eyebrow { font-size: 24px; font-weight: 600; letter-spacing: 5px; color: var(--rust); margin: 0 0 16px 0; }
+.title { font-size: 56px; font-weight: 700; line-height: 1.12; color: var(--navy); margin: 0; }
+.lede { font-size: 30px; line-height: 1.45; color: var(--ink); margin: 20px 0 0 0; }
+
+/* footer band */
+.foot { position: absolute; left: 128px; bottom: 64px; width: 1664px; height: 32px; display: flex; justify-content: space-between; align-items: center; }
+.foot p { font-size: 24px; color: var(--rust); margin: 0; }
+.foot .pg { font-weight: 600; }
+
+/* cards */
+.row { display: flex; gap: 32px; margin-top: 56px; }
+.card { flex: 1; background: var(--paper); border: 2px solid var(--line); border-radius: 24px; padding: 40px; display: flex; flex-direction: column; gap: 16px; }
+.card h3 { font-size: 36px; font-weight: 700; line-height: 1.2; color: var(--navy); margin: 0; }
+.card .body { font-size: 28px; line-height: 1.45; color: var(--ink); margin: 0; }
+.card .num { font-size: 28px; font-weight: 700; color: var(--amber); margin: 0; }
+.card x-icon { width: 48px; height: 48px; color: var(--amber); }
+
+/* navy statement band */
+.band { margin-top: auto; background: var(--navy); border-radius: 20px; padding: 32px 40px; }
+.band p { font-size: 30px; line-height: 1.4; color: var(--paper); margin: 0; }
+.band b { color: var(--amber); }
+
+/* tables */
+table { font-size: 26px; color: var(--ink); width: 100%; margin-top: 40px; }
+thead, .thead { background: var(--navy); }
+th { color: var(--paper); font-weight: 600; text-align: left; padding: 18px 24px; }
+td { padding: 18px 24px; }
+.tr-alt { background: var(--paper); }
+
+/* statement slide */
+.statement { background: var(--navy); justify-content: center; }
+.statement .eyebrow { color: var(--amber); }
+.statement .big { font-size: 88px; font-weight: 700; line-height: 1.08; color: var(--paper); margin: 0; }
+.statement .lede { color: var(--navy-soft); max-width: 1400px; }
+.statement .foot p { color: var(--navy-soft); }
+
+/* motion: settle in on arrival */
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } }
+.card, .step, .band { animation: rise 500ms cubic-bezier(.2,.7,.2,1) both; animation-delay: calc(var(--i, 0) * 110ms + 150ms); }

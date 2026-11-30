@@ -1,0 +1,16 @@
+<section id="tech">
+<p class="eyebrow">TECHNOLOGY</p>
+<h2 class="title">Proven building blocks, joined at the gate.</h2>
+<div style="display:flex; gap:20px; align-items:stretch; margin-top:48px;">
+<div class="card" style="--i:0;"><p class="num">1 · CAPTURE</p><h3>Phone app</h3><p class="body">Guided photos offline, with a reference marker for size.</p></div>
+<x-shape kind="arrow-right" style="background:#E2A13A; width:44px; height:24px; align-self:center;"></x-shape>
+<div class="card" style="--i:1; flex:1.4;"><p class="num">2 · MODELS</p><h3>Read, detect, measure</h3><p class="body">Nameplate OCR, defect and anomaly detection, document AI for certificates.</p></div>
+<x-shape kind="arrow-right" style="background:#E2A13A; width:44px; height:24px; align-self:center;"></x-shape>
+<div class="card" style="--i:2;"><p class="num">3 · RULES</p><h3>Check library</h3><p class="body">PO clauses and IS standards as checks per material.</p></div>
+<x-shape kind="arrow-right" style="background:#E2A13A; width:44px; height:24px; align-self:center;"></x-shape>
+<div class="card" style="--i:3; background:#1E2E58; border-color:#1E2E58;"><p class="num">4 · SAP QM</p><h3 style="color:#FBF8F1;">Usage decision</h3><p class="body" style="color:#C9D3EA;">Results fill the inspection lot. A person decides.</p></div>
+</div>
+<div class="band" style="--i:4"><p><b>Published results:</b> 94–99% nameplate OCR character accuracy, about 95% on insulator defects. Benchmarks, not a stores yard: the pilot measures ours.</p></div>
+<div class="foot"><p>Sources: Frontiers Energy Res. 2021; CIGRE D1-10516 (2026); SAP QM docs</p><p class="pg">09</p></div>
+<aside>Architecture in one line: phone capture, models, a rules layer, and SAP QM. In SAP QM, inspection type 01 creates an inspection lot at goods receipt against a PO, stock sits in quality stock, and the usage decision releases it. MaterialCheck fills in the inspection results; the officer makes the usage decision. APIs: API_MATERIAL_DOCUMENT_SRV and API_INSPECTIONLOT_SRV. Evidence: nameplate OCR papers report 94% character and 82% line accuracy at the low end and 99.3–99.7% at the high end, depending on image quality. Insulator defect models report 94.8–97.8% mAP on the CPLID dataset, and POWERGRID reports 95% on drone images. Anomaly detection (PatchCore) reaches about 99% image AUROC on the MVTec AD benchmark. Quantised YOLO runs in about 0.4 s per image on a mid-range Android phone, so offline use is realistic. Be honest: stores-yard photos are a different domain from these benchmarks, and the pilot exists to measure that. We could not confirm TGSPDCL’s SAP modules; ask the panel.</aside>
+</section>
