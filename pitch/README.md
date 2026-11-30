@@ -9,6 +9,8 @@ This folder holds the source files of two pitch decks. The decks use the Chitti 
 
 The live decks are private. Share them from the deck's **Share** menu. Export to PowerPoint or PDF from the same menu.
 
+For the full research, with sources and a change log for each deck, see [`RESEARCH.md`](RESEARCH.md).
+
 ## Files
 
 - `project/deck.json` gives the slide order and the sections.
