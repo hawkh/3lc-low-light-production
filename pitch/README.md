@@ -11,6 +11,21 @@ The live decks are private. Share them from the deck's **Share** menu. Export to
 
 For the full research, with sources and a change log for each deck, see [`RESEARCH.md`](RESEARCH.md).
 
+## PowerPoint files
+
+- `tisc/Chitti-MaterialCheck-TISC-2026.pptx` (18 slides)
+- `olympus/Chitti-Olympus.pptx` (12 slides)
+
+All text, cards and tables are editable shapes, not pictures. The speaker notes are in each slide's notes. The decks use the Poppins font. On a computer without Poppins, PowerPoint uses a substitute font and some lines can wrap differently. Install Poppins from Google Fonts before you present.
+
+To build the files again after you change a slide:
+
+1. In `tools/`, run `npm install`.
+2. For each deck, run `node build_preview.js ../tisc tisc.html`, then `node convert.js tisc.html ../tisc/project/deck.json ../tisc/Chitti-MaterialCheck-TISC-2026.pptx`. Use `../olympus` and `Chitti-Olympus.pptx` for the Olympus deck.
+3. To check the result, run `powershell -File render.ps1 <deck.pptx> render`, then `node compare.js tisc.html render cmp`. Each sheet shows the HTML slide on the left and the PowerPoint slide on the right.
+
+`convert.js` needs Google Chrome and an internet connection (to load Poppins). `render.ps1` needs PowerPoint.
+
 ## Files
 
 - `project/deck.json` gives the slide order and the sections.
